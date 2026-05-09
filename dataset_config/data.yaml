@@ -1,0 +1,9 @@
+train: ../fire_smoke_dataset/images/train
+val: ../fire_smoke_dataset/images/val
+test: ../fire_smoke_dataset/images/test
+
+nc: 2
+
+names:
+  0: smoke
+  1: fire

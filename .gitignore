@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# YOLOv5 training outputs
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Dataset
+fire_smoke_dataset/
+datasets/
+data/
+images/
+labels/
+
+# Results
+*.jpg
+*.png
+*.mp4
+*.avi
+*.json
+
+# System
+.DS_Store
